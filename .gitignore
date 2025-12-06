@@ -1,0 +1,45 @@
+# Ignorar archivos de Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar entornos virtuales
+env/
+venv/
+ENV/
+VENV/
+
+# Ignorar archivos de configuración de IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Ignorar archivos de dependencias
+*.egg
+*.egg-info/
+dist/
+build/
+*.tar.gz
+
+# Ignorar archivos de logs
+*.log
+
+# Ignorar archivos temporales
+*.bak
+*.tmp
+*.swp
+
+# Ignorar archivos de pruebas o directorios de pruebas
+tests/
+test/
+*.test.py
+
+# Ignorar configuraciones de Docker
+.docker/
+docker-compose.override.yml
+
+# Ignorar cualquier archivo sensible
+*.env
+*.secret

@@ -1,0 +1,21 @@
+services:
+  pdf-signer:
+    build: .
+    container_name: pdf_signer_service
+    ports:
+      - "5000:5000"
+    volumes:
+      # LADO IZQUIERDO (Tu servidor) : LADO DERECHO (Dentro del contenedor)
+      
+      # 1. Carpeta de entrada de PDFs
+      - ./pdfs:/app/input_pdfs
+      
+      # 2. Carpeta de certificados (Podemos ponerla como read-only :ro por seguridad)
+      - ./certs:/app/certificates:ro
+      
+      # 3. Carpeta de salida (Donde se guardan los firmados)
+      - ./signed_docs:/app/signed_docs
+      
+    restart: unless-stopped
+    environment:
+      - TZ=America/Guayaquil

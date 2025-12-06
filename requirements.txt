@@ -1,0 +1,7 @@
+fastapi==0.109.0
+uvicorn==0.27.0
+pyhanko[crypto]==0.19.0
+cryptography
+pydantic==2.5.3
+python-multipart
+pytz
